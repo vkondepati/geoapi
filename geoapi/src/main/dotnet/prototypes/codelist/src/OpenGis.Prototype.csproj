@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <RootNamespace>OpenGis</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Reuses the real OpenGis.Annotation (UmlAttribute, Obligation, Specification). -->
+    <ProjectReference Include="..\..\..\OpenGis\OpenGis.csproj" />
+  </ItemGroup>
+
+</Project>
